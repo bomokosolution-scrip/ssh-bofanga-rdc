@@ -97,7 +97,7 @@ server.on('connection', function(socket) {
         conn.destroy();
     });
 });
-server.listen(mainPort, function(){
+server.listen(mainPort, "0.0.0.0", function () {
     console.log("[INFO] Server started on port: " + mainPort);
     console.log("[INFO] Redirecting requests to: " + dhost + " at port " + dport);
 });
